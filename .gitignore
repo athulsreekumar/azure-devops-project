@@ -1,2 +1,5 @@
 /infra/*.tfvars
 */tfplan
+
+
+/infra/.terraform/
